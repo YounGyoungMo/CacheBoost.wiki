@@ -5,3 +5,6 @@ Welcome to the CacheBoost wiki!
 ![유저 api명세서](https://github.com/user-attachments/assets/7a70a295-ff2d-4c15-b3a9-cfebae11dc75)
 ![로그인 api 명세서](https://github.com/user-attachments/assets/39033f11-039a-4531-8de7-bdfdcaa48871)
 ![배송주소 api명세서](https://github.com/user-attachments/assets/948138f5-6dea-47ee-b060-0f6d3379e891)
+
+
+![CacheBoost 공개용ERD](https://github.com/user-attachments/assets/c6a564ec-bcdc-4a15-951c-b330a7570911)
